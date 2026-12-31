@@ -4,7 +4,7 @@ Loads emoji/UI configuration from `https://magic-scripts-online.vercel.app/heart
 
 ## Script Tag
 ```html
-<script src="[https://YOUR-PROJECT.vercel.app/magic-heart.global.js](https://YOUR-PROJECT.vercel.app/magic-heart.global.js)"></script>
+<script src="[https://ms-lib.vercel.app/magic-heart.global.js](https://ms-lib.vercel.app/magic-heart.global.js)"></script>
 <script>
   window.MagicHeart.createHeartEngine({
     allowRemoteScripts: false,
